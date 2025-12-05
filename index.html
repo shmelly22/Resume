@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Samuel Muroff – From Data to Reality</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Top navigation / hero bar -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand__name">Samuel Muroff</div>
+      <div class="brand__tagline">From Data to Reality</div>
+    </div>
+
+    <nav class="nav">
+      <a href="#about" class="nav__link">About</a>
+      <a href="#resume" class="nav__link">Resume</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#contact" class="nav__link">Contact</a>
+      <button class="nav__btn nav__btn--outline" id="seeMoreBtn" type="button">
+        See More
+      </button>
+      <button class="nav__btn" id="downloadBtn" type="button">
+        Download
+      </button>
+    </nav>
+  </header>
+
+  <main class="page">
+    <!-- About -->
+    <section id="about" class="section section--intro">
+      <div class="section__header">
+        <h2 class="section__title">About</h2>
+      </div>
+      <p class="section__text">
+        I transform raw data into clear, actionable insights through thoughtful engineering,
+        reproducible workflows, and user-centered interfaces.
+      </p>
+    </section>
+
+    <!-- Resume / contact / skills -->
+    <section id="resume" class="section section--grid">
+      <div class="section__header">
+        <h2 class="section__title">Resume</h2>
+      </div>
+
+      <div class="grid">
+        <!-- Left column: contact -->
+        <aside class="card card--contact">
+          <h3 class="card__title">Contact</h3>
+          <dl class="contact-list">
+            <div class="contact-list__row">
+              <dt>Cell</dt>
+              <dd><a href="tel:+18582292519">(858) 229-2519</a></dd>
+            </div>
+            <div class="contact-list__row">
+              <dt>Email</dt>
+              <dd><a href="mailto:muroffsammy@gmail.com">muroffsammy@gmail.com</a></dd>
+            </div>
+            <div class="contact-list__row">
+              <dt>LinkedIn</dt>
+              <dd>
+                <a href="https://linkedin.com/in/samuel-muroff" target="_blank" rel="noreferrer">
+                  linkedin.com/in/samuel-muroff
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+
+        <!-- Right column: skills -->
+        <section class="card card--skills">
+          <h3 class="card__title">Skills</h3>
+
+          <div class="skill-group">
+            <div class="skill-group__label">Data Engineering</div>
+            <div class="skill-group__items">
+              Data modeling and analysis through SQL, NumPy, Matplotlib, Excel, Google Sheets
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group__label">Programming</div>
+            <div class="skill-group__items">
+              Python, JavaScript (React, Node.js), Arduino, HTML, CSS
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group__label">Software</div>
+            <div class="skill-group__items">
+              Microsoft Office, Google Suite, GitHub, Figma, Arduino IDE, Onshape, SketchUp,
+              Adobe Aero, Photoshop, Lightroom, InDesign, Illustrator
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group__label">Mechanical</div>
+            <div class="skill-group__items">
+              3D Printing, FIRST Robotics, Electronic and Manual Bike Repair, Physical Computing
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group__label">Interpersonal</div>
+            <div class="skill-group__items">
+              Customer Service, Sales, Group Leadership, Communication, Community Outreach
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section__header">
+        <h2 class="section__title">Projects</h2>
+      </div>
+
+      <div class="projects">
+        <!-- Project 1: zuckerabudi.com -->
+        <article class="project-card">
+          <header class="project-card__header">
+            <div>
+              <h3 class="project-card__title">zuckerabudi.com</h3>
+              <div class="project-card__sub">
+                UI/UX Design • HTML • CSS • JS
+              </div>
+            </div>
+            <a
+              href="https://zuckerabudi.com"
+              target="_blank"
+              rel="noreferrer"
+              class="project-card__link"
+            >
+              Visit Site
+            </a>
+          </header>
+
+          <p class="project-card__text">
+            The site serves people's curiosity and interest about awareness and spirituality
+            through the insight and teaching of my friend Gil Zucker Abudi. I reach this need
+            by allowing people to access and learn from Gil.
+          </p>
+
+          <p class="project-card__text">
+            I implemented an email functionality so that you can contact Gil. I added a dark and
+            light theme so that people with varying sight abilities and types of devices can use
+            the site easier. There is a carousel so that you can access the works that Gil sees
+            as most relevant, too.
+          </p>
+
+          <p class="project-card__text">
+            It only saves cookies for the theme and allows for an opt-out. There is a privacy
+            policy button as well that creates a popup with all the information about what is
+            saved and why. Nothing leaves the user's device and it is all secure.
+          </p>
+        </article>
+
+        <!-- Project 2: Boulder Snowfall Predictor -->
+        <article class="project-card">
+          <header class="project-card__header">
+            <div>
+              <h3 class="project-card__title">Boulder Snowfall Predictor</h3>
+              <div class="project-card__sub">
+                Data Cleansing • Plots/Subplots • Python
+              </div>
+            </div>
+          </header>
+
+          <p class="project-card__text">
+            Over a 50-year Boulder climate study, built a reproducible pipeline to examine whether
+            the snow season is shifting earlier/later and how its timing relates to late summer
+            temperatures. Aggregated NOAA data from three sources: monthly mean temperatures
+            (scraped) and first/last snowfall dates (cleaned into CSVs). Standardized dates to
+            day of year to enable year-over-year comparison and season length calculations.
+          </p>
+
+          <p class="project-card__text">
+            Implemented the workflow in Python using pandas, numpy, requests, BeautifulSoup,
+            and datetime. Engineered a flexible scraper resilient to layout changes, performed
+            data validation and missing value checks, and computed Pearson correlations between
+            September mean temperature and (a) first snowfall day and (b) last snowfall day.
+            Also derived season length (days between first and last snowfall) to explore long-term
+            trends.
+          </p>
+
+          <p class="project-card__text">
+            Communicated findings with clear visuals: time series line charts for first/last
+            snowfall and September temperatures, plus scatter plots with trend lines to
+            illustrate correlation strength and direction. Documented assumptions, data
+            provenance, and limitations to support transparency and reuse. Deliverables
+            included cleaned datasets, analysis notebooks, and exportable figures suitable
+            for reports or presentations.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section section--contact">
+      <div class="section__header">
+        <h2 class="section__title">Contact</h2>
+      </div>
+      <p class="section__text">
+        Interested in data pipelines, climate analysis, or interactive web experiences?
+        Reach out via email or LinkedIn — I’d love to connect.
+      </p>
+      <div class="contact-cta">
+        <a class="contact-cta__btn" href="mailto:muroffsammy@gmail.com">Email Samuel</a>
+        <a
+          class="contact-cta__btn contact-cta__btn--ghost"
+          href="https://linkedin.com/in/samuel-muroff"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Connect on LinkedIn
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Samuel Muroff</span>
+    <span class="dot"></span>
+    <span>From Data to Reality</span>
+  </footer>
+</body>
+</html>
